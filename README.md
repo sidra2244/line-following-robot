@@ -1,64 +1,57 @@
-# Line Following Robot
+# 🤖 Line Following Robot
 
-A Line Following Robot is an autonomous robot that detects and follows a specific path using IR sensors and Arduino-based motor control.
+> 🚧 **WORK IN PROGRESS** - This project is currently under active development.
 
+## 📋 Project Status
 
+| Phase | Status | Completion |
+|-------|--------|------------|
+| Component Selection | ✅ Complete | 100% |
+| Circuit Design | ✅ Complete | 100% |
+| Code Development | 🔄 In Progress | 60% |
+| Assembly | 🔄 In Progress | 40% |
+| Testing | ⏳ Pending | 0% |
+| Documentation | 🔄 In Progress | 30% |
 
+## 🎯 Project Goal
 
- 🚧 Project Status
+Building an autonomous robot that detects and follows a black line using IR sensors.
 
-⚠️ Work in Progress
+## ✅ Completed So Far
+- [x] Component research and selection
+- [x] Basic circuit design
+- [x] Sensor logic implementation
+- [x] Motor control code
 
-The robot is still being built and tested.
+## 🔄 Currently Working On
+- [ ] PID control for smoother following
+- [ ] Speed calibration
+- [ ] Chassis assembly
 
-Features
+## 📅 Upcoming Tasks
+- [ ] Final assembly
+- [ ] Testing on different tracks
+- [ ] Performance optimization
 
-- Detects black line using IR sensors
-- Automatically follows the path
-- Arduino-based control system
-- Simple robotic movement logic
-- Beginner-friendly robotics project
+## 🛠️ Components (Planned)
 
- 🛠 Components Used
+| Component | Status |
+|-----------|--------|
+| Arduino Uno | ✅ Have it |
+| IR Sensors (2) | ✅ Have it |
+| DC Motors | ✅ Have it |
+| Motor Driver L298N | ✅ Have it |
+| Chassis | ⏳ Need to get |
+| Battery | ✅ Have it |
 
-- Arduino Uno / Nano
-- IR Sensors
-- L298N Motor Driver
-- DC Motors
-- Robot Chassis
-- Wheels
-- Battery Pack
-- Jumper Wires
+## 💻 Code Progress
 
- 
- ⚙️ How It Works
+```cpp
+// Basic structure working
+// Currently implementing PID control
 
-The IR sensors continuously read the surface below the robot.
-
-- If the sensor detects a black line, the robot adjusts its direction.
-- If the sensor detects a white surface, the robot continues moving.
-
-Arduino processes the sensor data and controls the motors accordingly.
-
- 💻 Technologies Used
-
-- Arduino IDE
-- Embedded C / Arduino Programming
-- Robotics Fundamentals
-- Sensor Integration
-
- 🚀 Future Improvements
-
-- Obstacle avoidance system
-- PID control for smooth movement
-- Bluetooth control
-- Speed optimization
-- Maze solving functionality
-
- 📂 Project Structure
-
-```bash
-Line-Following-Robot/
-│── code/
-│── circuit-diagram/
-│── README.md
+void loop() {
+    // Basic line detection working ✅
+    // Smooth turning - IN PROGRESS 🔄
+    // Speed control - PLANNED ⏳
+}
